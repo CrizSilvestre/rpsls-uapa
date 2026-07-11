@@ -1,0 +1,19 @@
+# --- Datos personales (excluidos del repositorio público) ---
+Sarmiento_Criz_MBD107_U4_Documento.docx
+Sarmiento_Criz_MBD107_U4_Historial.csv
+~$*.docx
+
+# --- Artefactos generados y de build ---
+build/
+datos/
+resumen.xlsx
+opciones_jugador.png
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Sistema ---
+.DS_Store

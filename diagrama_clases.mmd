@@ -1,0 +1,43 @@
+classDiagram
+    direction TB
+    class Jugador {
+        +str nombre
+        -int _puntuacion
+        -str _eleccion
+        +int puntuacion
+        +str eleccion
+        +elegir(opciones) str
+        +sumar_punto() void
+    }
+    class JugadorHumano {
+        +dict ABREVIATURAS$
+        +elegir(opciones) str
+    }
+    class JugadorMaquina {
+        +elegir(opciones) str
+    }
+    class JugadorWeb {
+        +elegir(opciones) str
+    }
+    class ReglasJuego {
+        +list OPCIONES$
+        +dict REGLAS$
+        +determinar_resultado(j, m) tuple
+    }
+    class Juego {
+        -Jugador _jugador
+        -Jugador _maquina
+        -ReglasJuego _reglas
+        -list _historial
+        -int _num_ronda
+        +jugar_ronda() dict
+        +guardar_historial(ruta) void
+        +analizar_resultados(ruta) dict
+        +iniciar(max_rondas) void
+    }
+    Jugador <|-- JugadorHumano : hereda
+    Jugador <|-- JugadorMaquina : hereda
+    Jugador <|-- JugadorWeb : hereda
+    Juego *-- "1" Jugador : jugador
+    Juego *-- "1" Jugador : maquina
+    Juego *-- "1" ReglasJuego : compone

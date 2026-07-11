@@ -1,0 +1,18 @@
+sequenceDiagram
+    participant U as usuario
+    participant J as juego: Juego
+    participant H as humano: JugadorWeb
+    participant M as maquina: JugadorMaquina
+    participant R as reglas: ReglasJuego
+    U->>J: jugar_ronda()
+    J->>H: elegir(opciones)
+    H-->>J: "spock"
+    J->>M: elegir(opciones)
+    M-->>J: "piedra" (aleatorio)
+    J->>R: determinar_resultado("spock","piedra")
+    R-->>J: ("Gana jugador", "Spock vaporiza a piedra")
+    J->>H: sumar_punto()
+    J-->>U: registro (8 campos) + marcador
+    Note over J: al terminar la partida
+    J->>J: guardar_historial("historial.csv")
+    J->>J: analizar_resultados()
