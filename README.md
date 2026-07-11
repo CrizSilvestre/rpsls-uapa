@@ -4,6 +4,10 @@ Proyecto de la Unidad IV · MBD-107 (Programación en Python). Transforma el jue
 procedimental de 3 opciones en una solución orientada a objetos de 5 opciones,
 con registro y análisis de datos con **pandas** y una **interfaz web** en HTML/CSS.
 
+![Interfaz web del juego](docs/captura.png)
+
+*La elección de la máquina se muestra como una ruleta giratoria que frena al elegir; el resultado lo decide el servidor al azar.*
+
 ## Estructura
 
 | Archivo | Descripción |
@@ -44,6 +48,8 @@ python generar_diagramas.py
 ```
 
 ## Diseño OOP
+
+![Diagrama de clases UML](diagrama_clases.png)
 
 - **`ReglasJuego`** — opciones válidas y `REGLAS` como diccionario anidado; una
   sola `determinar_resultado()` resuelve las 10 combinaciones sin cadenas de `if/elif`.

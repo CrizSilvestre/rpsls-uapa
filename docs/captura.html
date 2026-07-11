@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../static/style.css">
+  <style>body{background:#0e1524;}</style>
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <h1>Piedra · Papel · Tijeras · Lagarto · Spock</h1>
+      <p class="sub">Programación en Python · MBD-107 · Unidad IV · Diseño OOP</p>
+    </header>
+
+    <section>
+      <div class="marcador card">
+        <div class="lado"><span class="etq">Criz</span><span class="pts">2</span></div>
+        <div class="vs"><span id="contador-rondas">Ronda 3</span><small>VS</small></div>
+        <div class="lado"><span class="etq">Máquina</span><span class="pts">1</span></div>
+      </div>
+
+      <div class="arena card">
+        <div class="mano gana"><span class="emoji">🖖</span><span class="nom">spock</span></div>
+        <div class="rayo">⚡</div>
+        <div class="mano pierde">
+          <div class="reel-window"><div class="reel-strip"><div class="reel-cell">🪨</div></div></div>
+          <span class="nom">piedra</span>
+        </div>
+      </div>
+
+      <p class="resultado gana">✔ Spock vaporiza a piedra — ¡Ganaste la ronda!</p>
+
+      <div class="opciones">
+        <button class="op"><span class="e">🪨</span><span class="t">piedra</span></button>
+        <button class="op"><span class="e">📄</span><span class="t">papel</span></button>
+        <button class="op"><span class="e">✂️</span><span class="t">tijeras</span></button>
+        <button class="op"><span class="e">🦎</span><span class="t">lagarto</span></button>
+        <button class="op"><span class="e">🖖</span><span class="t">spock</span></button>
+      </div>
+
+      <div class="acciones">
+        <button class="btn-sec">Ver análisis (pandas) 📊</button>
+        <button class="btn-sec">Nueva partida ↺</button>
+      </div>
+    </section>
+
+    <footer class="pie">
+      <p>Las 10 combinaciones ganadoras se modelan con un diccionario anidado
+         <code>REGLAS</code> — sin cadenas de <code>if/elif</code>.</p>
+    </footer>
+  </div>
+</body>
+</html>
